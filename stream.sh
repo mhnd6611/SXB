@@ -11,7 +11,7 @@ ACCOUNT_NAME="Slayer_RT"
 BG_IMAGE_URL="https://cdn.phototourl.com/anon/2026-11-20-62f2e940-ef2b-47e8-bc8e-c7b7dfe3f7b8.jpg"
 
 # ── إعدادات الصوت الأول ──
-CLIP1_URL="https://www.image2url.com/r2/default/audio/1794504710389-f7679c92-16cb-475d-9cd8-c6e9796dbd69.mp3"
+CLIP1_URL="https://www.image2url.com/r2/default/audio/1794504710389-f7679c92-16cb-475d-9cd8-c6e9796dbd69.m3"
 CLIP1_INTERVAL=360
 CLIP1_FIRST_DELAY=45
 CLIP1_VOLUME=0.75
