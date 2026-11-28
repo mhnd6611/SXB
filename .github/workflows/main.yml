@@ -75,7 +75,7 @@ jobs:
 
       - name: تشغيل البث مع التسليم والتسلّم
         env:
-          RESTREAM_KEY: 're_12552561_event81737fba9ada4713ab13ad7e04a36880'
+          RESTREAM_KEY: 're_12215822_event7443f45547114c8aaf6a9153b0da6831'
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_RUN_ID: ${{ github.run_id }}
         run: |
