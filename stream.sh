@@ -8,7 +8,7 @@ set +m
 STREAMER="SXB"
 LOGO_URL="https://cdn.phototourl.com/anon/2026-11-20-b5a92a6a-471c-47a5-9a81-af43c13d5d7d.png"
 ACCOUNT_NAME="Slayer_RT"
-BG_IMAGE_URL="https://cdn.phototourl.com/anon/2026-11-20-62f2e940-ef2b-47e8-bc8e-c7b7dfe3f7b8.jpg"
+BG_IMAGE_URL="https://cdn.phototourl.com/anon/2026-11-29-ec456568-12a8-4163-8113-48d591e3fe08.jpg"
 
 # ── إعدادات الصوت الأول ──
 CLIP1_URL="https://www.image2url.com/r2/default/audio/1794504710389-f7679c92-16cb-475d-9cd8-c6e9796dbd69.m3"
